@@ -14,11 +14,21 @@ export interface Publication {
 
 export const publicationData: Publication[] = [
   // If you don't want to show publications, just make the array empty.
-
+  {
+    id: "social-comparison",
+    year: "2026",
+    conference: "Under Major Revision",
+    title: "Checking Up on Dr. AI: Social Comparison Feedback for Verifying AI-generated Medical Search Summaries",
+    authors: "Katelyn X. Mei, Lucy Lu Wang, Katharina Reinecke",
+    // paperUrl: "https://arxiv.org/abs/2608.17326",
+    // codeUrl: "https://github.com/jsmith/scalable-causal-discovery",
+    //bibtex: "https://arxiv.org/abs/2409.15476.bib",
+    tldr: "We investigate the effects of social comparison feedback on users' tendency to verify AI-generated medical search summaries.",
+  },
    {
     id: "ai-assisted-writing-collapse",
     year: "2026",
-    conference: "The 39th Annual ACM Symposium on User Interface Software and Technology (UIST)",
+    conference: "(Poster Paper)The 39th Annual ACM Symposium on User Interface Software and Technology (UIST) ",
     title: "Procedural Collapse: A Structural Account of Disengagement in LLM-Assisted Writing",
     authors: "Jaewon Kim, Katelyn X. Mei",
     paperUrl: "https://arxiv.org/abs/2608.17326",
@@ -55,26 +65,11 @@ export const publicationData: Publication[] = [
     tldr: "Large-scale analysis of human evaluation protocols for long-form text generation.",
     // imageUrl:
     //   "https://images.unsplash.com/photo-1561622539-dffbfc2008fd?q=80&w=2076&auto=format&fit=crop&ixlib=rb-4.0.3&ixid=M3wxMjA3fDB8MHxwaG90by1wYWdlfHx8fGVufDB8fHx8fA%3D%3D",
-    // award: "🏆 Best Paper Award",
+    award: "🏆 SAC Highlight",
     // if you have an image in public/images, you can use it like this:
     // imageUrl: "/images/publication-image.jpg"
   },
-  {
-    id: "critical-thinking",
-    year: "2025",
-    conference: "ACM Workshop on Human-AI Interaction for Augmented Reasoning (CHI)",
-    title: "Designing AI Systems that Augment Human Performed vs. Demonstrated Critical Thinking",
-    authors: "Katelyn X. Mei, Nic Weber",
-    paperUrl: "https://arxiv.org/abs/2504.14689",
-    // codeUrl: "https://github.com/jsmith/scalable-causal-discovery",
-    //bibtex: "https://arxiv.org/abs/2409.15476.bib",
-    tldr: "Propose new definitions for evaluating the impact of GenAI on human critical thinking and systems design.",
-    // imageUrl:
-    //   "https://images.unsplash.com/photo-1561622539-dffbfc2008fd?q=80&w=2076&auto=format&fit=crop&ixlib=rb-4.0.3&ixid=M3wxMjA3fDB8MHxwaG90by1wYWdlfHx8fGVufDB8fHx8fA%3D%3D",
-    // award: "🏆 Best Paper Award",
-    // if you have an image in public/images, you can use it like this:
-    // imageUrl: "/images/publication-image.jpg"
-  },
+  
   {
     id: "inclusive-speech-auditing",
     year: "2026",
@@ -102,6 +97,22 @@ export const publicationData: Publication[] = [
     // codeUrl: "https://github.com/jsmith/scalable-causal-discovery",
     //bibtex: "https://arxiv.org/abs/2409.15476.bib",
     tldr: "Examine the effect of individuals' decision-making patterns on their reliance on AI suggestions.",
+    // imageUrl:
+    //   "https://images.unsplash.com/photo-1561622539-dffbfc2008fd?q=80&w=2076&auto=format&fit=crop&ixlib=rb-4.0.3&ixid=M3wxMjA3fDB8MHxwaG90by1wYWdlfHx8fGVufDB8fHx8fA%3D%3D",
+    // award: "🏆 Best Paper Award",
+    // if you have an image in public/images, you can use it like this:
+    // imageUrl: "/images/publication-image.jpg"
+  },
+  {
+    id: "critical-thinking",
+    year: "2025",
+    conference: "ACM Workshop on Human-AI Interaction for Augmented Reasoning (CHI)",
+    title: "Designing AI Systems that Augment Human Performed vs. Demonstrated Critical Thinking",
+    authors: "Katelyn X. Mei, Nic Weber",
+    paperUrl: "https://arxiv.org/abs/2504.14689",
+    // codeUrl: "https://github.com/jsmith/scalable-causal-discovery",
+    //bibtex: "https://arxiv.org/abs/2409.15476.bib",
+    tldr: "Propose new definitions for evaluating the impact of GenAI on human critical thinking and systems design.",
     // imageUrl:
     //   "https://images.unsplash.com/photo-1561622539-dffbfc2008fd?q=80&w=2076&auto=format&fit=crop&ixlib=rb-4.0.3&ixid=M3wxMjA3fDB8MHxwaG90by1wYWdlfHx8fGVufDB8fHx8fA%3D%3D",
     // award: "🏆 Best Paper Award",
