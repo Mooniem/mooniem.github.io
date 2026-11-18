@@ -89,11 +89,11 @@ export const publicationData: Publication[] = [
 
   {
     id: "ai-reliance",
-    year: "2025",
+    year: "2026",
     conference: "ACM Transactions on Computer-Human Interaction (TOCHI)",
     title: "Passing the Buck to AI: How Individuals' Decision-Making Patterns Affect Reliance on AI",
     authors: "Katelyn X. Mei, Rock Yuren Pang, Alex Lyford, Lucy Lu Wang, Katharina Reinecke",
-    paperUrl: "https://arxiv.org/abs/2505.01537",
+    paperUrl: "https://dl.acm.org/doi/full/10.1145/3786326",
     // codeUrl: "https://github.com/jsmith/scalable-causal-discovery",
     //bibtex: "https://arxiv.org/abs/2409.15476.bib",
     tldr: "Examine the effect of individuals' decision-making patterns on their reliance on AI suggestions.",
