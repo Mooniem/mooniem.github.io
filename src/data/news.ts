@@ -14,7 +14,7 @@ export const newsData: News[] = [
     description: "Our paper on human evaluation protocols for long-form text generation received the SAC Highlight Award at ACL 2026!",
     link: "https://arxiv.org/abs/2606.07936",
   },
-      {
+  {
     date: "June 2026",
     title: "I'm starting my summer internship at Microsoft FATE Research!",
     description: "I'm excited to be interning at Microsoft FATE Research this summer, please reach out if you're interested in connecting!",
